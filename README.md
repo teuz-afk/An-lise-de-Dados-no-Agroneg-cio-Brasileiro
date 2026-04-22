@@ -6,9 +6,7 @@
 
 <br>
 
-# Nome do projeto
-
-## Nome do grupo
+# Análise de Dados no Agronegócio Brasileiro
 
 ## 👨‍🎓 Integrantes: 
 - Heleno Madeira RM570302
@@ -59,6 +57,7 @@ Antes de começar, você precisa ter instalado:
 
 ```bash
 git clone https://github.com/seu-repositorio.git
+```
 
 2. Acesse a pasta do projeto:
 
@@ -70,7 +69,13 @@ cd nome-do-repositorio
 
 5. Execute o script com o comando:
 
-source("src/seu_arquivo.R")
+``` bash
+source("src/analise_exploratoria.R")
+```
+ou
+``` bash
+source("src/analise_grafica.R")
+```
 
 ### 📊 O que o código faz
 
