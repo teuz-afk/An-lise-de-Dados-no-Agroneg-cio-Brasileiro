@@ -70,11 +70,11 @@ cd nome-do-repositorio
 5. Execute o script com o comando:
 
 ``` bash
-source("src/analise_exploratoria.R")
+source("src/AnaliseExploratoria.R")
 ```
 ou
 ``` bash
-source("src/analise_grafica.R")
+source("src/AnaliseGrafica.R")
 ```
 
 ### 📊 O que o código faz
